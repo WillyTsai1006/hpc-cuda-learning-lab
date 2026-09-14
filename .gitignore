@@ -1,0 +1,29 @@
+# CMake
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# 編譯產物
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+
+# Profiler 與 benchmark 產物
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.sqlite
+results/
+
+# 編輯器與作業系統
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
