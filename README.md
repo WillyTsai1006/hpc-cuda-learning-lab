@@ -18,7 +18,7 @@
 - 效能分析工具：Nsight Systems 與 Nsight Compute。
 - 專案 3 的叢集層：先完成單機多 GPU，再加入 MPI。
 
-如果你使用原生 Windows 而沒有 WSL2，請先把這個專案當作教材閱讀。Windows 可以進行 CUDA 開發，但 Linux/WSL2 的 HPC 工具與 MPI 工作流程通常較順暢。
+原生 Windows 可使用 MSVC 建置 CUDA 練習。MPI 與 NCCL 的主要開發環境為 Linux/WSL2。
 
 ## 學習順序
 
@@ -76,6 +76,10 @@ scripts/
   check_scaffold.ps1
   check_scaffold.sh
 ```
+
+## 環境設定與驗收
+
+請參閱 [WSL2 與 Windows 建置流程](docs/windows-wsl2.md) 和 [環境驗收報告](docs/environment-report.md)。
 
 ## 第一個命令
 

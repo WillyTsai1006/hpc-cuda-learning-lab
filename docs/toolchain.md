@@ -49,13 +49,7 @@ mpirun --version
 
 ## 建置流程
 
-每個練習最終都應該支援：
-
-```bash
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build -j
-./build/<program> --help
-```
+每個練習各自設定與建置。請參閱 [WSL2 與原生 Windows 建置指令](windows-wsl2.md) 及 [環境驗收報告](environment-report.md)。
 
 ## 為何要使用 Release Build
 
